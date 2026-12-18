@@ -1,0 +1,11 @@
+name,picks_steps,uses_tools,keeps_memory,unattended
+Chat window with a language model,no,no,no,no
+Support bot with a fixed FAQ,no,no,no,yes
+Zapier style email to sheet flow,no,yes,no,yes
+Nightly backup script,no,yes,no,yes
+Reasoning model asked a math question,yes,no,no,no
+Coding assistant in an editor,yes,yes,no,no
+Competitor price watcher,yes,yes,yes,yes
+Inbox sorter that drafts replies,yes,yes,yes,no
+Research agent run once from a prompt,yes,yes,no,no
+Overdue invoice chaser on a schedule,yes,yes,yes,yes
