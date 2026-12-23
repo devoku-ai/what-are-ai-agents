@@ -285,6 +285,7 @@ Devoku plans start from $39 a month for one computer, or $29 a month when billed
 - [ai-agent-automation](https://github.com/devoku-ai/ai-agent-automation): lint scheduled agent job specs and plan runs, skips and cost.
 - [agentic-ai-governance](https://github.com/devoku-ai/agentic-ai-governance): check an agent action log against a permission policy and score the controls.
 - [custom-ai-agents](https://github.com/devoku-ai/custom-ai-agents): set up a custom agent in 8 steps, with a script that writes its first instructions.
+- [no-code-ai-agent-builder](https://github.com/devoku-ai/no-code-ai-agent-builder): score an agent job brief and build a first agent step by step.
 
 ## Contributing
 
